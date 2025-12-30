@@ -1,6 +1,6 @@
 package com.taskmanager;
 
-public class Task {
+public class Task implements Completable {
 
     private String title;
     private String description;
