@@ -12,19 +12,20 @@ public class Task implements Completable {
         this.completed = false;
     }
 
-    public void markAsCompleted() {
-        this.completed = true;
-    }
-
-    public boolean isCompleted() {
-        return completed;
-    }
-
     public String getTitle() {
         return title;
     }
 
     public String getDescription() {
         return description;
+    }
+
+    public void complete() {
+        this.completed = true;
+    }
+
+    @Override
+    public boolean isCompleted() {
+        return completed;
     }
 }
